@@ -1,0 +1,50 @@
+OCR PROJECT RESULTS
+
+Ground Truth:
+R&D : Suggestion: Date: Licensee Yes No 597005708 R&D QUALITY IMPROVEMENT SUGGESTION/ SOLUTION FORM Name / Phone Ext. : M. Hamann P. Harper, P. Martinez 9/ 3/ 92 R&D Group: J. S. Wigand Supervisor / Manager Discontinue coal retention analyses on licensee submitted product samples (Note : Coal Retention testing is not performed by most licensees. Other B&W physical measurements as ends stability and inspection for soft spots in ciparettes are thought to be sufficient measures to assure cigarette physical integrity. The proposed action will increase laboratory productivity . ) Suggested Solutions (s) : Delete coal retention from the list of standard analyses performed on licensee submitted product samples. Special requests for coal retention testing could still be submitted on an exception basis. Have you contacted your Manager/ Supervisor? Manager Comments: Manager, please contact suggester and forward comments to the Quality Council. qip . wp
+
+Recognized Text:
+wed QUALITY TurROTDONT
+SUCCESTION/SOLUTION FORM .
+
+Mane/Prene Ext.: HHmana. P. Hareer, Patines = Date: 9/3/92
+
+Supervisot/ianagee: Lf, Vinend BSD Group: Licensee.
+
+fuggestion: Discontinue coal retention enalyses on License qubaiteed
+
+product samples. (Note: Coal Retention kestiog 18 not
+Perforacd by most Licensees, Other BAU physical
+Teosurements s@ ends stability end inspection for soft
+epeta {n cigarettes are thought to be eufficient manures
+te asrure clgaratee physical Jetegrity. The propossd
+setlon will increase Isboratory productivity.)
+
+Suggested folutton(s}: Delete coal retention from the List of standard
+analyses performed on licenses subeitted
+prodwe samples. Speciel requests for coal
+retectlon tenting could still be subsltted ca
+an exception baste.
+
+Mave you contacted your Nanager/Superviser? — tee _“
+
+Nenager Comments: Manager, please contact suggester end forvard
+
+comments to the Quality Council.
+
+—
+
+—
+
+ee
+
+—
+
+sip.wp
+
+597005708
+
+
+Evaluation:
+WER: 0.6069
+CER: 0.2563
